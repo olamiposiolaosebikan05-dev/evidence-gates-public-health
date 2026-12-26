@@ -1,0 +1,134 @@
+{
+  "calls": [
+    "REPORTING-GATE",
+    "WATERLEVEL-GATE",
+    "CENSOR-GATE"
+  ],
+  "cases": [
+    {
+      "synthetic_scope": "REPORTING-GATE",
+      "suggestions": [
+        "REPORTING-GATE"
+      ],
+      "wrong_token_refused": true,
+      "replay_refused": true,
+      "card": {
+        "status": "verified_card",
+        "question_digest": "4787d8b5b7865c89cbba258812b8c1083bf5f97e166507fc0d2924508fb7f393",
+        "tag": "REPORTING-GATE",
+        "verified": true,
+        "card": "source: skills/report-completeness/SKILL.md\nlocator: lines 5-9\n\n# REPORTING-GATE\nCheck expected facility-period reports against received reports, then separately timely reports. An absent report is not a facility closed, a zero service count, or a missing patient. A submitted report alone does not establish field completeness or validity.\nFictional example: 80 of 100 expected reports submitted; 60 on time. Reporting completeness is 80%; timely reporting is 60%; neither gives the percentage of eligible people served. If a facility list changes, reconcile the denominator first.\nSource: WHO Data Quality Review, desk review, facility reporting completeness and timeliness, https://cdn.who.int/media/docs/default-source/data-quality-pages/2021_-dqa_module-2_desk-review-of-data-quality.pdf (p.32 PDF index).",
+        "receiptId": "qr_8455fc2277854a2e983401ea",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "sourceObjectId": "sha256-b73e12f0ffe8425e02ef021ff9cc57fcf96f18c8f4c50bc75985ee6aae4d43ce",
+        "receipt_file": "qr_8455fc2277854a2e983401ea.json",
+        "receipt_sha256": "81fff056a4f3ba6cea42ef59de02cbf0bbf0afb3397b90da956a831ee9dbe20e",
+        "verify": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_8455fc2277854a2e983401ea",
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+          "principal": "box:reader",
+          "redactedCaller": true,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "cite": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-81fff056a4f3ba6cea42ef59de02cbf0bbf0afb3397b90da956a831ee9dbe20e",
+          "pack": {
+            "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+            "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+          }
+        },
+        "limitation": "A receipt does not establish source truth, clinical accuracy or a causal finding."
+      }
+    },
+    {
+      "synthetic_scope": "WATERLEVEL-GATE",
+      "suggestions": [
+        "WATERLEVEL-GATE"
+      ],
+      "wrong_token_refused": true,
+      "replay_refused": true,
+      "card": {
+        "status": "verified_card",
+        "question_digest": "8ffb9d6368e1ff0eb32f5f0995c37b090392624f1e9c30627228418d2bd21efc",
+        "tag": "WATERLEVEL-GATE",
+        "verified": true,
+        "card": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receiptId": "qr_4faf12b4c2e542e7be75b29a",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "sourceObjectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "receipt_file": "qr_4faf12b4c2e542e7be75b29a.json",
+        "receipt_sha256": "37eefe4015f7edd238936e3e2af8c0f11a9db15431b008890e7c15c733e46a71",
+        "verify": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_4faf12b4c2e542e7be75b29a",
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+          "principal": "box:reader",
+          "redactedCaller": true,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "cite": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-37eefe4015f7edd238936e3e2af8c0f11a9db15431b008890e7c15c733e46a71",
+          "pack": {
+            "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+            "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+          }
+        },
+        "limitation": "A receipt does not establish source truth, clinical accuracy or a causal finding."
+      }
+    },
+    {
+      "synthetic_scope": "CENSOR-GATE",
+      "suggestions": [
+        "CENSOR-GATE"
+      ],
+      "wrong_token_refused": true,
+      "replay_refused": true,
+      "card": {
+        "status": "verified_card",
+        "question_digest": "13fd6c6399107f89ae9b0ba92bd92d15e334fed0e20b6fa8a92f6aee7bc437ea",
+        "tag": "CENSOR-GATE",
+        "verified": true,
+        "card": "source: skills/suppression-bounds/SKILL.md\nlocator: lines 5-9\n\n# CENSOR-GATE\nA source value greater than 99% exposes an interval, not a precise 99.5% or 100%; a dash may denote missing data according to its source codebook. Do not turn absent/suppressed values into zeros. Use the published interval and label uncertainty; consult the specific source codebook.\nFictional example: if population is 20,000 and coverage is greater than 99% up to 100%, modeled unserved count is 0 to less than 200. If coverage is unknown, do not report that interval unless the source supports it.\nSource background: WHO/UNICEF JMP data downloads and definitions, https://washdata.org/data/downloads",
+        "receiptId": "qr_03316ed8c8e64b5a8fe78064",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "sourceObjectId": "sha256-0ffc5db7729c2b800db3e9f34327a913b62490cffc6dcdeb427dfa72cad9a152",
+        "receipt_file": "qr_03316ed8c8e64b5a8fe78064.json",
+        "receipt_sha256": "e0c8685bf55ddca549b12c6df80a4c37d38c6019a59d45a21afa5d93a86cc5a3",
+        "verify": {
+          "ok": true,
+          "version": "knolo-receipt-bundle-v1",
+          "type": "openclaw-knolo-query-v1",
+          "receiptId": "qr_03316ed8c8e64b5a8fe78064",
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+          "principal": "box:reader",
+          "redactedCaller": true,
+          "integrity": "record-and-replay",
+          "decision": "allow"
+        },
+        "cite": {
+          "version": "knolo-verified-answer-v1",
+          "bundleSha256": "sha256-e0c8685bf55ddca549b12c6df80a4c37d38c6019a59d45a21afa5d93a86cc5a3",
+          "pack": {
+            "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+            "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+          }
+        },
+        "limitation": "A receipt does not establish source truth, clinical accuracy or a causal finding."
+      }
+    }
+  ],
+  "cancel_no_lookup": true,
+  "human_review": false
+}

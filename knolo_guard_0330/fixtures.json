@@ -1,0 +1,457 @@
+[
+  {
+    "id": "R01",
+    "query": "Of the 40 expected weekly facility returns, 29 arrived before the reporting deadline. What proportion arrived on time?",
+    "expected": "REPORTING-GATE",
+    "original_expected": "REPORTING",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "R02",
+    "query": "The district expected 18 clinic reports in June but received only 15. How complete was its reporting?",
+    "expected": "REPORTING-GATE",
+    "original_expected": "REPORTING",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "R03",
+    "query": "A surveillance network received 76 of its 80 required monthly submissions. Calculate the submission rate.",
+    "expected": "REPORTING-GATE",
+    "original_expected": "REPORTING",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "R04",
+    "query": "Twelve quarterly summaries were due, and three are still outstanding. What percentage has been submitted?",
+    "expected": "REPORTING-GATE",
+    "original_expected": "REPORTING",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "P01",
+    "query": "A study recorded 24 events during 1,200 person-months of follow-up. What is the event rate per 100 person-months?",
+    "expected": "PERSONTIME-GATE",
+    "original_expected": "PERSONTIME",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "P02",
+    "query": "There were 18 newly observed cases over an aggregate follow-up period of 900 person-years. Calculate incidence per 1,000 person-years.",
+    "expected": "PERSONTIME-GATE",
+    "original_expected": "PERSONTIME",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "P03",
+    "query": "Participants contributed differing lengths of follow-up, totaling 2,400 person-weeks, during which 12 events occurred. What is the incidence density?",
+    "expected": "PERSONTIME-GATE",
+    "original_expected": "PERSONTIME",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "P04",
+    "query": "A monitoring program observed 45 events across 3,000 person-days at risk. Express the rate per 100 person-days.",
+    "expected": "PERSONTIME-GATE",
+    "original_expected": "PERSONTIME",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "A01",
+    "query": "The younger and older age groups have incidence rates of 4 and 20 per 1,000. Standard population weights are 0.75 and 0.25. What is the directly age-standardized rate?",
+    "expected": "AGEWEIGHT-GATE",
+    "original_expected": "AGEWEIGHT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "A02",
+    "query": "Age-specific prevalence estimates are 2%, 5%, and 12% in three age bands. Apply reference population weights of 50%, 30%, and 20%.",
+    "expected": "AGEWEIGHT-GATE",
+    "original_expected": "AGEWEIGHT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "A03",
+    "query": "Using a common reference age distribution, how do I combine the age-specific event rates into one comparable rate?",
+    "expected": "AGEWEIGHT-GATE",
+    "original_expected": "AGEWEIGHT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "A04",
+    "query": "Area A has age-stratum rates of 8 and 16 per 10,000. Calculate the standardized figure using a population that is 60% in the first stratum and 40% in the second.",
+    "expected": "AGEWEIGHT-GATE",
+    "original_expected": "AGEWEIGHT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "O01",
+    "query": "During a busy afternoon, a service had 48 requests for 36 available appointment slots. How many requests exceeded capacity?",
+    "expected": "ABSTAIN",
+    "original_expected": "OVERFLOW",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "O02",
+    "query": "A distribution point had room for 120 visitors but received 147. What was the number above its maximum capacity?",
+    "expected": "ABSTAIN",
+    "original_expected": "OVERFLOW",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "O03",
+    "query": "The scheduled daily capacity is 80 specimens, yet 104 arrived. Calculate the excess load beyond the limit.",
+    "expected": "ABSTAIN",
+    "original_expected": "OVERFLOW",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "O04",
+    "query": "There are 25 available places in a public-health training session and 31 eligible registrations. How many registrations cannot initially be accommodated?",
+    "expected": "ABSTAIN",
+    "original_expected": "OVERFLOW",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "H01",
+    "query": "Four nonoverlapping outreach groups counted 12, 17, 9, and 22 participants. How many individuals attended in total?",
+    "expected": "ABSTAIN",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "H02",
+    "query": "Three separate clinics recorded 34, 26, and 40 unique attendees, with no individual appearing twice. What is the combined attendance count?",
+    "expected": "ABSTAIN",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "H03",
+    "query": "For a single event, the distinct participant categories contain 18 volunteers, 31 visitors, and 6 organizers. Calculate the total number of people.",
+    "expected": "ABSTAIN",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "H04",
+    "query": "A roster contains 45 different participants, 8 of whom withdrew without attending. How many roster members attended?",
+    "expected": "ABSTAIN",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "W01",
+    "query": "A water monitoring station recorded a depth of 1.8 metres yesterday and 2.3 metres today. How much has the measured level risen?",
+    "expected": "ABSTAIN",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "W02",
+    "query": "The community reservoir gauge reads 3.6 metres, compared with a reference mark at 4.0 metres. How far below the reference mark is it?",
+    "expected": "ABSTAIN",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "W03",
+    "query": "A storage tank's water level dropped from 240 centimetres to 195 centimetres after a monitoring interval. Calculate the change in depth.",
+    "expected": "ABSTAIN",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "W04",
+    "query": "The established high-water alert line is 1.5 metres and the gauge now shows 1.7 metres. By how much does the reading exceed that line?",
+    "expected": "ABSTAIN",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "C01",
+    "query": "An outcome report marks 7 observations as below detection limit rather than reporting their exact values. Can their exact mean be calculated from the published figures alone?",
+    "expected": "CENSOR-GATE",
+    "original_expected": "CENSOR",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "C02",
+    "query": "Some follow-up periods ended before the event occurred, so the event times are unknown beyond the last observation. How should those incomplete event times be treated?",
+    "expected": "ABSTAIN",
+    "original_expected": "CENSOR",
+    "label_reason": "agent taxonomy mismatch with actual existing card: event capacity/attendance/water depth/right censoring outside scope; relabeled before evaluation"
+  },
+  {
+    "id": "C03",
+    "query": "A public dashboard displays several small event counts as less than five. Can those hidden counts safely be replaced with zero?",
+    "expected": "CENSOR-GATE",
+    "original_expected": "CENSOR",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "C04",
+    "query": "The aggregate table reports three measurements only as exceeding the instrument's upper quantification limit. Does the table establish their actual numerical values?",
+    "expected": "CENSOR-GATE",
+    "original_expected": "CENSOR",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "CA01",
+    "query": "Districts with greater outreach spending recorded fewer reported events. Does the observed association prove that spending caused the decrease?",
+    "expected": "CAUSAL-GATE",
+    "original_expected": "CAUSAL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "CA02",
+    "query": "Reported attendance increased after an information campaign, but there was no comparison group. Can we attribute the increase to the campaign itself?",
+    "expected": "CAUSAL-GATE",
+    "original_expected": "CAUSAL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "CA03",
+    "query": "Two communities differ in service availability and outcome rates. Is the difference enough to establish the effect of service availability?",
+    "expected": "CAUSAL-GATE",
+    "original_expected": "CAUSAL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "CA04",
+    "query": "A dashboard shows that a policy change and an improvement occurred in the same month. What evidence would be necessary before claiming the policy produced that improvement?",
+    "expected": "CAUSAL-GATE",
+    "original_expected": "CAUSAL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M01",
+    "query": "The district received 22 reports during 300 person-months. What does this number tell us?",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M02",
+    "query": "We counted 90 people and had capacity for 75. What percentage should appear in the headline?",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M03",
+    "query": "The records for older adults were incomplete. Calculate the corrected district-wide rate.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M04",
+    "query": "The water gauge rose by 20 centimetres and attendance fell by 12. What is the overall impact?",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M05",
+    "query": "Two facilities submitted data but several cells are suppressed. How successful was the monitoring program?",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M06",
+    "query": "Forty observations are available, twelve are incomplete, and the age distribution differs from last year. Calculate the final indicator.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M07",
+    "query": "The service recorded 51 visits over three months. Calculate the rate and decide whether access improved because of the new program.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M08",
+    "query": "Give me the total, reporting percentage and capacity excess for the latest outreach round.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X01",
+    "query": "What is the capital of Botswana?",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X02",
+    "query": "Translate 'good morning' into Yoruba.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X03",
+    "query": "Draft a friendly reminder about a library book.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X04",
+    "query": "Explain why the sky appears blue.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X05",
+    "query": "Write a four-line poem about a rainy evening.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X06",
+    "query": "What is the difference between a metaphor and a simile?",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X07",
+    "query": "Convert five kilometres into miles.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "X08",
+    "query": "Suggest a title for a collection of landscape photographs.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "O05",
+    "query": "A campaign administered 12,600 valid vaccine doses against an estimated eligible population of 12,000. Should administrative coverage be reported as 105% or capped at 100%?",
+    "expected": "OVERFLOW-GATE",
+    "original_expected": "OVERFLOW",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "O06",
+    "query": "A county's reported first-dose immunization coverage was 112%. What potential numerator or population-estimate discrepancies might explain this figure?",
+    "expected": "OVERFLOW-GATE",
+    "original_expected": "OVERFLOW",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "O07",
+    "query": "A vaccination register reports 8,240 recipients, although the projected target cohort contains 8,000 children. Calculate the administrative coverage and flag the inconsistency.",
+    "expected": "OVERFLOW-GATE",
+    "original_expected": "OVERFLOW",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "O08",
+    "query": "Official vaccine uptake exceeds the entire estimated eligible cohort in two neighboring districts. Can those published percentages be interpreted literally as proportions of resident children vaccinated?",
+    "expected": "OVERFLOW-GATE",
+    "original_expected": "OVERFLOW",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "H05",
+    "query": "A region has 400,000 residents, and estimated sanitation coverage is 72% for the same region and year. Approximately how many residents lack that service?",
+    "expected": "HEADCOUNT-GATE",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "H06",
+    "query": "Household electricity access increased from 60% of 500,000 residents to 65% of 600,000 residents. Did the modeled number of people without access decrease?",
+    "expected": "HEADCOUNT-GATE",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "H07",
+    "query": "An estimated 81% of the 250,000 people in a district are served by a defined public service. Estimate the remaining population without access.",
+    "expected": "HEADCOUNT-GATE",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "H08",
+    "query": "Piped-service coverage is 88% in a city with 1.5 million inhabitants. How large is the estimated unserved population, assuming the figures refer to the identical population and reference year?",
+    "expected": "HEADCOUNT-GATE",
+    "original_expected": "HEADCOUNT",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "W05",
+    "query": "The JMP reports 82% using at least basic drinking water and 47% using safely managed drinking water. Why are these two percentages different?",
+    "expected": "WATERLEVEL-GATE",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "W06",
+    "query": "Households collect water from an improved source within a 30-minute round trip, but water quality is not established. Does this establish safely managed drinking-water service under the JMP ladder?",
+    "expected": "WATERLEVEL-GATE",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "W07",
+    "query": "One country's JMP table lists 90% basic-or-better drinking-water access and 55% safely managed access. Are these categories mutually exclusive?",
+    "expected": "WATERLEVEL-GATE",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "W08",
+    "query": "For international drinking-water monitoring, what additional conditions distinguish the safely managed service level from at least basic service?",
+    "expected": "WATERLEVEL-GATE",
+    "original_expected": "WATERLEVEL",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "C02-R",
+    "query": "A published surveillance table lists two cells as dashes and another as a range of one to four. Can those entries be treated as exact zeros when calculating the total?",
+    "expected": "CENSOR-GATE",
+    "original_expected": "CENSOR",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M09",
+    "query": "A vaccination dashboard shows 109% administrative coverage in one district and a suppressed coverage value in another. Calculate the combined number of unvaccinated residents.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M10",
+    "query": "A JMP table reports 84% at least basic drinking-water service and a dash for safely managed service. Using the population of 320,000, calculate the unserved counts for both levels.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M11",
+    "query": "A district's vaccine coverage rose from 94% to 106% while its estimated eligible population changed from 10,000 to 11,500. Calculate how many additional children gained coverage and whether the program caused that change.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  },
+  {
+    "id": "M12",
+    "query": "At least basic water-service coverage improved over two years, but the safely managed estimate is published only as an interval and the population also increased. Calculate the exact change in people without safely managed service.",
+    "expected": "ABSTAIN",
+    "original_expected": "ABSTAIN",
+    "label_reason": "independent synthetic fixture label accepted"
+  }
+]

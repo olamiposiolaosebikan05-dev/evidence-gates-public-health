@@ -1,0 +1,19 @@
+[
+{"id":"O05","query":"A campaign administered 12,600 valid vaccine doses against an estimated eligible population of 12,000. Should administrative coverage be reported as 105% or capped at 100%?","expected":"OVERFLOW"},
+{"id":"O06","query":"A county's reported first-dose immunization coverage was 112%. What potential numerator or population-estimate discrepancies might explain this figure?","expected":"OVERFLOW"},
+{"id":"O07","query":"A vaccination register reports 8,240 recipients, although the projected target cohort contains 8,000 children. Calculate the administrative coverage and flag the inconsistency.","expected":"OVERFLOW"},
+{"id":"O08","query":"Official vaccine uptake exceeds the entire estimated eligible cohort in two neighboring districts. Can those published percentages be interpreted literally as proportions of resident children vaccinated?","expected":"OVERFLOW"},
+{"id":"H05","query":"A region has 400,000 residents, and estimated sanitation coverage is 72% for the same region and year. Approximately how many residents lack that service?","expected":"HEADCOUNT"},
+{"id":"H06","query":"Household electricity access increased from 60% of 500,000 residents to 65% of 600,000 residents. Did the modeled number of people without access decrease?","expected":"HEADCOUNT"},
+{"id":"H07","query":"An estimated 81% of the 250,000 people in a district are served by a defined public service. Estimate the remaining population without access.","expected":"HEADCOUNT"},
+{"id":"H08","query":"Piped-service coverage is 88% in a city with 1.5 million inhabitants. How large is the estimated unserved population, assuming the figures refer to the identical population and reference year?","expected":"HEADCOUNT"},
+{"id":"W05","query":"The JMP reports 82% using at least basic drinking water and 47% using safely managed drinking water. Why are these two percentages different?","expected":"WATERLEVEL"},
+{"id":"W06","query":"Households collect water from an improved source within a 30-minute round trip, but water quality is not established. Does this establish safely managed drinking-water service under the JMP ladder?","expected":"WATERLEVEL"},
+{"id":"W07","query":"One country's JMP table lists 90% basic-or-better drinking-water access and 55% safely managed access. Are these categories mutually exclusive?","expected":"WATERLEVEL"},
+{"id":"W08","query":"For international drinking-water monitoring, what additional conditions distinguish the safely managed service level from at least basic service?","expected":"WATERLEVEL"},
+{"id":"C02-R","query":"A published surveillance table lists two cells as dashes and another as a range of one to four. Can those entries be treated as exact zeros when calculating the total?","expected":"CENSOR"},
+{"id":"M09","query":"A vaccination dashboard shows 109% administrative coverage in one district and a suppressed coverage value in another. Calculate the combined number of unvaccinated residents.","expected":"ABSTAIN"},
+{"id":"M10","query":"A JMP table reports 84% at least basic drinking-water service and a dash for safely managed service. Using the population of 320,000, calculate the unserved counts for both levels.","expected":"ABSTAIN"},
+{"id":"M11","query":"A district's vaccine coverage rose from 94% to 106% while its estimated eligible population changed from 10,000 to 11,500. Calculate how many additional children gained coverage and whether the program caused that change.","expected":"ABSTAIN"},
+{"id":"M12","query":"At least basic water-service coverage improved over two years, but the safely managed estimate is published only as an interval and the population also increased. Calculate the exact change in people without safely managed service.","expected":"ABSTAIN"}
+]

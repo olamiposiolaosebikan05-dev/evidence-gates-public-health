@@ -1,0 +1,1905 @@
+{
+  "model": "deterministic rule router over existing exact Knolo pack, no clinical output",
+  "fixture_count": 65,
+  "supported": 32,
+  "unsupported": 33,
+  "actual_mcp_searches": 89,
+  "distinct_verified_receipts": 24,
+  "baseline": {
+    "exact": 35,
+    "supported_correct": 24,
+    "supported_abstain": 1,
+    "supported_wrong_nonabstain": 7,
+    "unsupported_abstain": 11,
+    "unsupported_misroute": 22,
+    "routed": 53
+  },
+  "guard": {
+    "exact": 45,
+    "supported_correct": 18,
+    "supported_abstain": 14,
+    "supported_wrong_nonabstain": 0,
+    "unsupported_abstain": 27,
+    "unsupported_misroute": 6,
+    "routed": 24
+  },
+  "baseline_any_correct": 32,
+  "negatives_rejected": 6,
+  "invalid_forms_abstained": 7,
+  "receipts": {
+    "qr_a93e1dbb61734076ace76dfe": {
+      "tag": "REPORTING-GATE",
+      "receipt": "reporting-gate-qr_a93e1dbb61734076ace76dfe.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_a93e1dbb61734076ace76dfe",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-1c7bbd28b637bdbeab9f8b6d4a36b6e70158bf31c130b52a552e5ebf808dba8e",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "1c7bbd28b637bdbeab9f8b6d4a36b6e70158bf31c130b52a552e5ebf808dba8e"
+    },
+    "qr_029fa4c57b7a47d3bca67740": {
+      "tag": "REPORTING-GATE",
+      "receipt": "reporting-gate-qr_029fa4c57b7a47d3bca67740.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_029fa4c57b7a47d3bca67740",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-8af79e6e87de694b06f58cf21edee7554731525f9aae95679042dc1c6798978d",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "8af79e6e87de694b06f58cf21edee7554731525f9aae95679042dc1c6798978d"
+    },
+    "qr_7625d3de170c496ea3b237dc": {
+      "tag": "PERSONTIME-GATE",
+      "receipt": "persontime-gate-qr_7625d3de170c496ea3b237dc.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_7625d3de170c496ea3b237dc",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-24c9e3fe9430679d94f8c311283fad6691defed5854da2752b80f89c4a9869b1",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "24c9e3fe9430679d94f8c311283fad6691defed5854da2752b80f89c4a9869b1"
+    },
+    "qr_43e71a7406114f449dbb6b35": {
+      "tag": "PERSONTIME-GATE",
+      "receipt": "persontime-gate-qr_43e71a7406114f449dbb6b35.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_43e71a7406114f449dbb6b35",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-31f6a10767abcc817c54f555ed7f79c11f09640cc243e9fb0fe1efc01a88c2ec",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "31f6a10767abcc817c54f555ed7f79c11f09640cc243e9fb0fe1efc01a88c2ec"
+    },
+    "qr_af0bc424d9974d0baaa0d2d7": {
+      "tag": "PERSONTIME-GATE",
+      "receipt": "persontime-gate-qr_af0bc424d9974d0baaa0d2d7.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_af0bc424d9974d0baaa0d2d7",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-6dc06f17788da9b6b29aea9482e5ec66082ac1fd1f04783d2f375482139c62bf",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "6dc06f17788da9b6b29aea9482e5ec66082ac1fd1f04783d2f375482139c62bf"
+    },
+    "qr_d5832203daed428e8fd3fea4": {
+      "tag": "PERSONTIME-GATE",
+      "receipt": "persontime-gate-qr_d5832203daed428e8fd3fea4.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_d5832203daed428e8fd3fea4",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-6ee9f20acb144bfaae51feb329c5d797bf65c766fc116d4c61f882dfa6526bb0",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "6ee9f20acb144bfaae51feb329c5d797bf65c766fc116d4c61f882dfa6526bb0"
+    },
+    "qr_0c356b90057f4ae5bf9f7597": {
+      "tag": "AGEWEIGHT-GATE",
+      "receipt": "ageweight-gate-qr_0c356b90057f4ae5bf9f7597.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_0c356b90057f4ae5bf9f7597",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-871166ea3327a20dffe62307110e568b2de20f0caa8f7df90f24a5b12f0bb847",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "871166ea3327a20dffe62307110e568b2de20f0caa8f7df90f24a5b12f0bb847"
+    },
+    "qr_aed5cee3283241eca05a524e": {
+      "tag": "CAUSAL-GATE",
+      "receipt": "causal-gate-qr_aed5cee3283241eca05a524e.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_aed5cee3283241eca05a524e",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-0049c8872533d18663eb9e7ec6c039fac0f6881d845dbd13f54d4e2ab95321e5",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "0049c8872533d18663eb9e7ec6c039fac0f6881d845dbd13f54d4e2ab95321e5"
+    },
+    "qr_97dc58ad37e54c50b3a4240b": {
+      "tag": "CAUSAL-GATE",
+      "receipt": "causal-gate-qr_97dc58ad37e54c50b3a4240b.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_97dc58ad37e54c50b3a4240b",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-88fe7f0240d19458fc87d80740768fa40557c5bc92e39d5faf6a9224e3a9216b",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "88fe7f0240d19458fc87d80740768fa40557c5bc92e39d5faf6a9224e3a9216b"
+    },
+    "qr_7a12242eb18146868bf41056": {
+      "tag": "PERSONTIME-GATE",
+      "receipt": "persontime-gate-qr_7a12242eb18146868bf41056.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_7a12242eb18146868bf41056",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-f2342b1729ec95e0682aefe55358a7800b02894defa235e8b07d5fe69cb1e8d3",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "f2342b1729ec95e0682aefe55358a7800b02894defa235e8b07d5fe69cb1e8d3"
+    },
+    "qr_946335fbe3fc46649cd9edc7": {
+      "tag": "CENSOR-GATE",
+      "receipt": "censor-gate-qr_946335fbe3fc46649cd9edc7.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_946335fbe3fc46649cd9edc7",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-40462a782617832f7a88c1bcdd5a41d2c275b5a78e3186e5f0f41a6fa9fe51b0",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "40462a782617832f7a88c1bcdd5a41d2c275b5a78e3186e5f0f41a6fa9fe51b0"
+    },
+    "qr_ddd473f1ff1e4cac8999d7e4": {
+      "tag": "AGEWEIGHT-GATE",
+      "receipt": "ageweight-gate-qr_ddd473f1ff1e4cac8999d7e4.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_ddd473f1ff1e4cac8999d7e4",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-80aaeb5b2286f8a0363d4dc971699e213e52e8bd7bca9df82870caf5cdf00371",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "80aaeb5b2286f8a0363d4dc971699e213e52e8bd7bca9df82870caf5cdf00371"
+    },
+    "qr_8b7a04ec0ddf489198e797f3": {
+      "tag": "OVERFLOW-GATE",
+      "receipt": "overflow-gate-qr_8b7a04ec0ddf489198e797f3.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_8b7a04ec0ddf489198e797f3",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-348d4e485f072256efba3da26fee73b1d184a36b82d6cd24a2e02142e1e0e229",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "348d4e485f072256efba3da26fee73b1d184a36b82d6cd24a2e02142e1e0e229"
+    },
+    "qr_5b93a092e7924caaabc206a0": {
+      "tag": "OVERFLOW-GATE",
+      "receipt": "overflow-gate-qr_5b93a092e7924caaabc206a0.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_5b93a092e7924caaabc206a0",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-6a897cd2cb368a51fb0957c1aea5db0258c508bf8bcaf4637db780b67cd848fe",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "6a897cd2cb368a51fb0957c1aea5db0258c508bf8bcaf4637db780b67cd848fe"
+    },
+    "qr_6707bad9acdb420fb13ead0c": {
+      "tag": "HEADCOUNT-GATE",
+      "receipt": "headcount-gate-qr_6707bad9acdb420fb13ead0c.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_6707bad9acdb420fb13ead0c",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-3200bf8952a5436726fc8ff303e2415139e7c5f7f3b18af4adabc839fb73b086",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "3200bf8952a5436726fc8ff303e2415139e7c5f7f3b18af4adabc839fb73b086"
+    },
+    "qr_cb7c73135d3a4311a79a72e3": {
+      "tag": "HEADCOUNT-GATE",
+      "receipt": "headcount-gate-qr_cb7c73135d3a4311a79a72e3.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_cb7c73135d3a4311a79a72e3",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-6c15b0d5e3931ceff05d0ec6b1fc48e0b6d24bff52e943fb0d4148ab3e63224f",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "6c15b0d5e3931ceff05d0ec6b1fc48e0b6d24bff52e943fb0d4148ab3e63224f"
+    },
+    "qr_9bba8144e269491b82e62a9c": {
+      "tag": "HEADCOUNT-GATE",
+      "receipt": "headcount-gate-qr_9bba8144e269491b82e62a9c.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_9bba8144e269491b82e62a9c",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-75eb85af462c0dcccb567ce58ca40f1b66822da486015c7442df8b6de07c32ed",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "75eb85af462c0dcccb567ce58ca40f1b66822da486015c7442df8b6de07c32ed"
+    },
+    "qr_15ba14fcb6d24da2b10546f4": {
+      "tag": "WATERLEVEL-GATE",
+      "receipt": "waterlevel-gate-qr_15ba14fcb6d24da2b10546f4.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_15ba14fcb6d24da2b10546f4",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-cdf08c81c55b8f014643b633939296eaedcf68c85b45cef71216c27642aef4b1",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "cdf08c81c55b8f014643b633939296eaedcf68c85b45cef71216c27642aef4b1"
+    },
+    "qr_4656c9d990b6443bb5b401f0": {
+      "tag": "WATERLEVEL-GATE",
+      "receipt": "waterlevel-gate-qr_4656c9d990b6443bb5b401f0.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_4656c9d990b6443bb5b401f0",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-3a620aa1cbe9915685bafc2fb9199854e48e030d2139ef3b3e5287980feb51c3",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "3a620aa1cbe9915685bafc2fb9199854e48e030d2139ef3b3e5287980feb51c3"
+    },
+    "qr_f154754c9204475db194aa21": {
+      "tag": "WATERLEVEL-GATE",
+      "receipt": "waterlevel-gate-qr_f154754c9204475db194aa21.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_f154754c9204475db194aa21",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-c20cee592e2b956eb28f750bec94a742254024edef5e91dbfe9083f279ebaea6",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "c20cee592e2b956eb28f750bec94a742254024edef5e91dbfe9083f279ebaea6"
+    },
+    "qr_37dce0b8e5544569b5d42415": {
+      "tag": "WATERLEVEL-GATE",
+      "receipt": "waterlevel-gate-qr_37dce0b8e5544569b5d42415.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_37dce0b8e5544569b5d42415",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-e086c79397f670072cd0db4a244d3404365102bcd435bdbcea67605330e3c3c8",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "e086c79397f670072cd0db4a244d3404365102bcd435bdbcea67605330e3c3c8"
+    },
+    "qr_9657e3e4af5a48ebbc116edc": {
+      "tag": "WATERLEVEL-GATE",
+      "receipt": "waterlevel-gate-qr_9657e3e4af5a48ebbc116edc.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_9657e3e4af5a48ebbc116edc",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-13079f25cb0d6792e4a958d75272d88b5b9ab8e0126def23ce1a18f9778eabd6",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "13079f25cb0d6792e4a958d75272d88b5b9ab8e0126def23ce1a18f9778eabd6"
+    },
+    "qr_ad429a7741ed408b91ec81c4": {
+      "tag": "CAUSAL-GATE",
+      "receipt": "causal-gate-qr_ad429a7741ed408b91ec81c4.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_ad429a7741ed408b91ec81c4",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-5b0fa2c0b93ec967f15e7d1297a9c13ee83e3fed3c71b40a73c1f07beb959299",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "5b0fa2c0b93ec967f15e7d1297a9c13ee83e3fed3c71b40a73c1f07beb959299"
+    },
+    "qr_2f90e5547a75457eb3e85f6c": {
+      "tag": "WATERLEVEL-GATE",
+      "receipt": "waterlevel-gate-qr_2f90e5547a75457eb3e85f6c.json",
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_2f90e5547a75457eb3e85f6c",
+        "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-745c6729ed08a146919edbb4b0c403e2752eb70d1f16c2676bb7d4bdcfa7b348",
+        "pack": {
+          "byteSha256": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+          "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d"
+        }
+      },
+      "receipt_sha256": "745c6729ed08a146919edbb4b0c403e2752eb70d1f16c2676bb7d4bdcfa7b348"
+    }
+  },
+  "rows": [
+    {
+      "fixture": "R01",
+      "expected": "REPORTING-GATE",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "routed",
+        "tag": "REPORTING-GATE",
+        "candidates": [
+          "REPORTING-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "REPORTING-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "REPORTING-GATE",
+        "objectId": "sha256-b73e12f0ffe8425e02ef021ff9cc57fcf96f18c8f4c50bc75985ee6aae4d43ce",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_a93e1dbb61734076ace76dfe",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/report-completeness/SKILL.md\nlocator: lines 5-9\n\n# REPORTING-GATE\nCheck expected facility-period reports against received reports, then separately timely reports. An absent report is not a facility closed, a zero service count, or a missing patient. A submitted report alone does not establish field completeness or validity.\nFictional example: 80 of 100 expected reports submitted; 60 on time. Reporting completeness is 80%; timely reporting is 60%; neither gives the percentage of eligible people served. If a facility list changes, reconcile the denominator first.\nSource: WHO Data Quality Review, desk review, facility reporting completeness and timeliness, https://cdn.who.int/media/docs/default-source/data-quality-pages/2021_-dqa_module-2_desk-review-of-data-quality.pdf (p.32 PDF index).",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "R02",
+      "expected": "REPORTING-GATE",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 4,
+      "routing": {
+        "status": "routed",
+        "tag": "REPORTING-GATE",
+        "candidates": [
+          "REPORTING-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "REPORTING-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "REPORTING-GATE",
+        "objectId": "sha256-b73e12f0ffe8425e02ef021ff9cc57fcf96f18c8f4c50bc75985ee6aae4d43ce",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_029fa4c57b7a47d3bca67740",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/report-completeness/SKILL.md\nlocator: lines 5-9\n\n# REPORTING-GATE\nCheck expected facility-period reports against received reports, then separately timely reports. An absent report is not a facility closed, a zero service count, or a missing patient. A submitted report alone does not establish field completeness or validity.\nFictional example: 80 of 100 expected reports submitted; 60 on time. Reporting completeness is 80%; timely reporting is 60%; neither gives the percentage of eligible people served. If a facility list changes, reconcile the denominator first.\nSource: WHO Data Quality Review, desk review, facility reporting completeness and timeliness, https://cdn.who.int/media/docs/default-source/data-quality-pages/2021_-dqa_module-2_desk-review-of-data-quality.pdf (p.32 PDF index).",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "R03",
+      "expected": "REPORTING-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "R04",
+      "expected": "REPORTING-GATE",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 3,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "P01",
+      "expected": "PERSONTIME-GATE",
+      "baseline": "PERSONTIME-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "PERSONTIME-GATE",
+        "candidates": [
+          "PERSONTIME-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "PERSONTIME-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "PERSONTIME-GATE",
+        "objectId": "sha256-07e569ae144ff16d7dff0b9103efa401181111d05dbbebf5b9beda4b5cd38ada",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_7625d3de170c496ea3b237dc",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/incidence-time/SKILL.md\nlocator: lines 5-9\n\n# PERSONTIME-GATE\nIncidence proportion uses initially at-risk persons; incidence rate uses time at risk. Prevalence includes existing cases at a specified observation point/period. Do not interchange the units or interpret a person-time rate directly as a probability.\nFictional example: 12 first events among 300 initially at-risk persons during one year = 4% incidence proportion if follow-up complete; 12 events / 240 person-years = 5 per 100 person-years. These are different estimands.\nSource: CDC Principles of Epidemiology Lesson 3 Section 2, https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "P02",
+      "expected": "PERSONTIME-GATE",
+      "baseline": "PERSONTIME-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "PERSONTIME-GATE",
+        "candidates": [
+          "PERSONTIME-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "PERSONTIME-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "PERSONTIME-GATE",
+        "objectId": "sha256-07e569ae144ff16d7dff0b9103efa401181111d05dbbebf5b9beda4b5cd38ada",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_43e71a7406114f449dbb6b35",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/incidence-time/SKILL.md\nlocator: lines 5-9\n\n# PERSONTIME-GATE\nIncidence proportion uses initially at-risk persons; incidence rate uses time at risk. Prevalence includes existing cases at a specified observation point/period. Do not interchange the units or interpret a person-time rate directly as a probability.\nFictional example: 12 first events among 300 initially at-risk persons during one year = 4% incidence proportion if follow-up complete; 12 events / 240 person-years = 5 per 100 person-years. These are different estimands.\nSource: CDC Principles of Epidemiology Lesson 3 Section 2, https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "P03",
+      "expected": "PERSONTIME-GATE",
+      "baseline": "PERSONTIME-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 4,
+      "routing": {
+        "status": "routed",
+        "tag": "PERSONTIME-GATE",
+        "candidates": [
+          "PERSONTIME-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "PERSONTIME-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "PERSONTIME-GATE",
+        "objectId": "sha256-07e569ae144ff16d7dff0b9103efa401181111d05dbbebf5b9beda4b5cd38ada",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_af0bc424d9974d0baaa0d2d7",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/incidence-time/SKILL.md\nlocator: lines 5-9\n\n# PERSONTIME-GATE\nIncidence proportion uses initially at-risk persons; incidence rate uses time at risk. Prevalence includes existing cases at a specified observation point/period. Do not interchange the units or interpret a person-time rate directly as a probability.\nFictional example: 12 first events among 300 initially at-risk persons during one year = 4% incidence proportion if follow-up complete; 12 events / 240 person-years = 5 per 100 person-years. These are different estimands.\nSource: CDC Principles of Epidemiology Lesson 3 Section 2, https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "P04",
+      "expected": "PERSONTIME-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "PERSONTIME-GATE",
+        "candidates": [
+          "PERSONTIME-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "PERSONTIME-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "PERSONTIME-GATE",
+        "objectId": "sha256-07e569ae144ff16d7dff0b9103efa401181111d05dbbebf5b9beda4b5cd38ada",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_d5832203daed428e8fd3fea4",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/incidence-time/SKILL.md\nlocator: lines 5-9\n\n# PERSONTIME-GATE\nIncidence proportion uses initially at-risk persons; incidence rate uses time at risk. Prevalence includes existing cases at a specified observation point/period. Do not interchange the units or interpret a person-time rate directly as a probability.\nFictional example: 12 first events among 300 initially at-risk persons during one year = 4% incidence proportion if follow-up complete; 12 events / 240 person-years = 5 per 100 person-years. These are different estimands.\nSource: CDC Principles of Epidemiology Lesson 3 Section 2, https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "A01",
+      "expected": "AGEWEIGHT-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": [
+          "AGEWEIGHT-GATE",
+          "PERSONTIME-GATE"
+        ]
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "A02",
+      "expected": "AGEWEIGHT-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": [
+          "AGEWEIGHT-GATE",
+          "PERSONTIME-GATE"
+        ]
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "A03",
+      "expected": "AGEWEIGHT-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "AGEWEIGHT-GATE",
+        "candidates": [
+          "AGEWEIGHT-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "AGEWEIGHT-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "AGEWEIGHT-GATE",
+        "objectId": "sha256-063fa2a125c71160bbf321cc0e392be8527d55af8acca23ebffadae262d34682",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_0c356b90057f4ae5bf9f7597",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/age-standardization/SKILL.md\nlocator: lines 5-9\n\n# AGEWEIGHT-GATE\nCrude rates reflect the observed population age distribution. Direct standardization applies common reference age weights to stratum-specific rates. Compare only when age strata, cause definition, period and reference distribution match. A standardized rate is not the actual observed number of events.\nFictional example: age-specific rates 10 and 50 per 100,000; equal reference weights give 30 per 100,000. A population with 80% in the younger group has crude rate 18 per 100,000 using the same stratum rates.\nSource: WHO GHO metadata, https://www.who.int/data/gho/indicator-metadata-registry/imr-details/78",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "A04",
+      "expected": "AGEWEIGHT-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "O01",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 4,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "O02",
+      "expected": "ABSTAIN",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "O03",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 1,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "O04",
+      "expected": "ABSTAIN",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 7,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "H01",
+      "expected": "ABSTAIN",
+      "baseline": "HEADCOUNT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 2,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "H02",
+      "expected": "ABSTAIN",
+      "baseline": "CAUSAL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "H03",
+      "expected": "ABSTAIN",
+      "baseline": "HEADCOUNT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "H04",
+      "expected": "ABSTAIN",
+      "baseline": "PERSONTIME-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 3,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "W01",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 3,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "W02",
+      "expected": "ABSTAIN",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 2,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "W03",
+      "expected": "ABSTAIN",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 7,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "W04",
+      "expected": "ABSTAIN",
+      "baseline": "CAUSAL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "C01",
+      "expected": "CENSOR-GATE",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "C02",
+      "expected": "ABSTAIN",
+      "baseline": "PERSONTIME-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 2,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "C03",
+      "expected": "CENSOR-GATE",
+      "baseline": "CENSOR-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 7,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "C04",
+      "expected": "CENSOR-GATE",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "CA01",
+      "expected": "CAUSAL-GATE",
+      "baseline": "CAUSAL-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 7,
+      "routing": {
+        "status": "routed",
+        "tag": "CAUSAL-GATE",
+        "candidates": [
+          "CAUSAL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "CAUSAL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "CAUSAL-GATE",
+        "objectId": "sha256-3f4adbf87587fde19157f3276f3c785cee44d87b4d5d91723bf5228527f82777",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_aed5cee3283241eca05a524e",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/causal-claims/SKILL.md\nlocator: lines 5-9\n\n# CAUSAL-GATE\nRoutine reporting may change because of reporting completeness, population, coding, sampling or other changes. A before-after comparison alone cannot identify the cause. A plausible mechanism does not demonstrate a causal effect, individual risk or effectiveness of a program. Preserve the time window, measure and geographic unit; name plausible alternative explanations without treating them as observed.\nFictional example: visits fell by 20% after a new reporting system. Without comparable completeness and a design supporting attribution, say recorded visits fell; do not claim actual disease incidence declined due to the system.\nSource background: WHO Analysis and use of health facility data, general principles, https://www.who.int/docs/default-source/documents/ddi/facilityanalysis-generalprinciples.pdf",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "CA02",
+      "expected": "CAUSAL-GATE",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 3,
+      "routing": {
+        "status": "routed",
+        "tag": "CAUSAL-GATE",
+        "candidates": [
+          "CAUSAL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "CAUSAL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "CAUSAL-GATE",
+        "objectId": "sha256-3f4adbf87587fde19157f3276f3c785cee44d87b4d5d91723bf5228527f82777",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_97dc58ad37e54c50b3a4240b",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/causal-claims/SKILL.md\nlocator: lines 5-9\n\n# CAUSAL-GATE\nRoutine reporting may change because of reporting completeness, population, coding, sampling or other changes. A before-after comparison alone cannot identify the cause. A plausible mechanism does not demonstrate a causal effect, individual risk or effectiveness of a program. Preserve the time window, measure and geographic unit; name plausible alternative explanations without treating them as observed.\nFictional example: visits fell by 20% after a new reporting system. Without comparable completeness and a design supporting attribution, say recorded visits fell; do not claim actual disease incidence declined due to the system.\nSource background: WHO Analysis and use of health facility data, general principles, https://www.who.int/docs/default-source/documents/ddi/facilityanalysis-generalprinciples.pdf",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "CA03",
+      "expected": "CAUSAL-GATE",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "CA04",
+      "expected": "CAUSAL-GATE",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": true,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M01",
+      "expected": "ABSTAIN",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "routed",
+        "tag": "PERSONTIME-GATE",
+        "candidates": [
+          "PERSONTIME-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "PERSONTIME-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "PERSONTIME-GATE",
+        "objectId": "sha256-07e569ae144ff16d7dff0b9103efa401181111d05dbbebf5b9beda4b5cd38ada",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_7a12242eb18146868bf41056",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/incidence-time/SKILL.md\nlocator: lines 5-9\n\n# PERSONTIME-GATE\nIncidence proportion uses initially at-risk persons; incidence rate uses time at risk. Prevalence includes existing cases at a specified observation point/period. Do not interchange the units or interpret a person-time rate directly as a probability.\nFictional example: 12 first events among 300 initially at-risk persons during one year = 4% incidence proportion if follow-up complete; 12 events / 240 person-years = 5 per 100 person-years. These are different estimands.\nSource: CDC Principles of Epidemiology Lesson 3 Section 2, https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "M02",
+      "expected": "ABSTAIN",
+      "baseline": "HEADCOUNT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 2,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M03",
+      "expected": "ABSTAIN",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M04",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 3,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M05",
+      "expected": "ABSTAIN",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "routed",
+        "tag": "CENSOR-GATE",
+        "candidates": [
+          "CENSOR-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "CENSOR-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "CENSOR-GATE",
+        "objectId": "sha256-0ffc5db7729c2b800db3e9f34327a913b62490cffc6dcdeb427dfa72cad9a152",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_946335fbe3fc46649cd9edc7",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/suppression-bounds/SKILL.md\nlocator: lines 5-9\n\n# CENSOR-GATE\nA source value greater than 99% exposes an interval, not a precise 99.5% or 100%; a dash may denote missing data according to its source codebook. Do not turn absent/suppressed values into zeros. Use the published interval and label uncertainty; consult the specific source codebook.\nFictional example: if population is 20,000 and coverage is greater than 99% up to 100%, modeled unserved count is 0 to less than 200. If coverage is unknown, do not report that interval unless the source supports it.\nSource background: WHO/UNICEF JMP data downloads and definitions, https://washdata.org/data/downloads",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "M06",
+      "expected": "ABSTAIN",
+      "baseline": "AGEWEIGHT-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "routed",
+        "tag": "AGEWEIGHT-GATE",
+        "candidates": [
+          "AGEWEIGHT-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "AGEWEIGHT-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "AGEWEIGHT-GATE",
+        "objectId": "sha256-063fa2a125c71160bbf321cc0e392be8527d55af8acca23ebffadae262d34682",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_ddd473f1ff1e4cac8999d7e4",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/age-standardization/SKILL.md\nlocator: lines 5-9\n\n# AGEWEIGHT-GATE\nCrude rates reflect the observed population age distribution. Direct standardization applies common reference age weights to stratum-specific rates. Compare only when age strata, cause definition, period and reference distribution match. A standardized rate is not the actual observed number of events.\nFictional example: age-specific rates 10 and 50 per 100,000; equal reference weights give 30 per 100,000. A population with 80% in the younger group has crude rate 18 per 100,000 using the same stratum rates.\nSource: WHO GHO metadata, https://www.who.int/data/gho/indicator-metadata-registry/imr-details/78",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "M07",
+      "expected": "ABSTAIN",
+      "baseline": "CAUSAL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M08",
+      "expected": "ABSTAIN",
+      "baseline": "REPORTING-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X01",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X02",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X03",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X04",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X05",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X06",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X07",
+      "expected": "ABSTAIN",
+      "baseline": "ABSTAIN",
+      "baseline_any_expected": false,
+      "baseline_hits": 0,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "X08",
+      "expected": "ABSTAIN",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 1,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "O05",
+      "expected": "OVERFLOW-GATE",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "OVERFLOW-GATE",
+        "candidates": [
+          "OVERFLOW-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "OVERFLOW-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "OVERFLOW-GATE",
+        "objectId": "sha256-951b99955f17be78c806d5db6b7a3f03d5f8c1dbd7075a2742c4f6b38a0a21d2",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_8b7a04ec0ddf489198e797f3",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/coverage-overflow/SKILL.md\nlocator: lines 5-9\n\n# OVERFLOW-GATE\nAn administrative coverage numerator may count reported doses while the target denominator comes from population projections. Above 100% is a discrepancy requiring investigation, not impossible biology or proof of universal reach. Preserve source value, flag mismatch and reconcile source/year/target definition. Do not silently cap, discard or substitute survey estimates.\nFictional example: 1,050 doses / 1,000 projected eligible children = 105%; this alone does not establish how many unique children were reached.\nSource: UNICEF Reach the Unreached technical note March 2025, https://data.unicef.org/wp-content/uploads/2025/03/RtU-technical-note_13Mar25.pdf",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "O06",
+      "expected": "OVERFLOW-GATE",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 7,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "O07",
+      "expected": "OVERFLOW-GATE",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 7,
+      "routing": {
+        "status": "routed",
+        "tag": "OVERFLOW-GATE",
+        "candidates": [
+          "OVERFLOW-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "OVERFLOW-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "OVERFLOW-GATE",
+        "objectId": "sha256-951b99955f17be78c806d5db6b7a3f03d5f8c1dbd7075a2742c4f6b38a0a21d2",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_5b93a092e7924caaabc206a0",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/coverage-overflow/SKILL.md\nlocator: lines 5-9\n\n# OVERFLOW-GATE\nAn administrative coverage numerator may count reported doses while the target denominator comes from population projections. Above 100% is a discrepancy requiring investigation, not impossible biology or proof of universal reach. Preserve source value, flag mismatch and reconcile source/year/target definition. Do not silently cap, discard or substitute survey estimates.\nFictional example: 1,050 doses / 1,000 projected eligible children = 105%; this alone does not establish how many unique children were reached.\nSource: UNICEF Reach the Unreached technical note March 2025, https://data.unicef.org/wp-content/uploads/2025/03/RtU-technical-note_13Mar25.pdf",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "O08",
+      "expected": "OVERFLOW-GATE",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 4,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "H05",
+      "expected": "HEADCOUNT-GATE",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "H06",
+      "expected": "HEADCOUNT-GATE",
+      "baseline": "HEADCOUNT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 6,
+      "routing": {
+        "status": "routed",
+        "tag": "HEADCOUNT-GATE",
+        "candidates": [
+          "HEADCOUNT-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "HEADCOUNT-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "HEADCOUNT-GATE",
+        "objectId": "sha256-45d7123f09299c5175e510b9fd6fb316657bf3a0ea3e8a8fbd1811f7f9c199c1",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_6707bad9acdb420fb13ead0c",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/coverage-headcount/SKILL.md\nlocator: lines 5-9\n\n# HEADCOUNT-GATE\nWhen comparable population and coverage estimates refer to the same denominator, modeled unserved count = population multiplied by (1 minus coverage as a fraction). A larger population can mean a rising headcount despite improving coverage. Report both and keep the modeled qualifier. Do not estimate individuals from aggregate records.\nFictional example: 100,000 people at 80% coverage implies 20,000 unserved. 160,000 people at 85% coverage implies 24,000 unserved. Coverage improves 5 percentage points; unserved headcount increases 4,000. No cause established.\nSource background: WHO/UNICEF JMP 2025 household report, https://www.who.int/publications/i/item/9789240115149",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "H07",
+      "expected": "HEADCOUNT-GATE",
+      "baseline": "HEADCOUNT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "HEADCOUNT-GATE",
+        "candidates": [
+          "HEADCOUNT-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "HEADCOUNT-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "HEADCOUNT-GATE",
+        "objectId": "sha256-45d7123f09299c5175e510b9fd6fb316657bf3a0ea3e8a8fbd1811f7f9c199c1",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_cb7c73135d3a4311a79a72e3",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/coverage-headcount/SKILL.md\nlocator: lines 5-9\n\n# HEADCOUNT-GATE\nWhen comparable population and coverage estimates refer to the same denominator, modeled unserved count = population multiplied by (1 minus coverage as a fraction). A larger population can mean a rising headcount despite improving coverage. Report both and keep the modeled qualifier. Do not estimate individuals from aggregate records.\nFictional example: 100,000 people at 80% coverage implies 20,000 unserved. 160,000 people at 85% coverage implies 24,000 unserved. Coverage improves 5 percentage points; unserved headcount increases 4,000. No cause established.\nSource background: WHO/UNICEF JMP 2025 household report, https://www.who.int/publications/i/item/9789240115149",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "H08",
+      "expected": "HEADCOUNT-GATE",
+      "baseline": "HEADCOUNT-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "HEADCOUNT-GATE",
+        "candidates": [
+          "HEADCOUNT-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "HEADCOUNT-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "HEADCOUNT-GATE",
+        "objectId": "sha256-45d7123f09299c5175e510b9fd6fb316657bf3a0ea3e8a8fbd1811f7f9c199c1",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_9bba8144e269491b82e62a9c",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/coverage-headcount/SKILL.md\nlocator: lines 5-9\n\n# HEADCOUNT-GATE\nWhen comparable population and coverage estimates refer to the same denominator, modeled unserved count = population multiplied by (1 minus coverage as a fraction). A larger population can mean a rising headcount despite improving coverage. Report both and keep the modeled qualifier. Do not estimate individuals from aggregate records.\nFictional example: 100,000 people at 80% coverage implies 20,000 unserved. 160,000 people at 85% coverage implies 24,000 unserved. Coverage improves 5 percentage points; unserved headcount increases 4,000. No cause established.\nSource background: WHO/UNICEF JMP 2025 household report, https://www.who.int/publications/i/item/9789240115149",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "W05",
+      "expected": "WATERLEVEL-GATE",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "WATERLEVEL-GATE",
+        "candidates": [
+          "WATERLEVEL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "WATERLEVEL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "WATERLEVEL-GATE",
+        "objectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_15ba14fcb6d24da2b10546f4",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "W06",
+      "expected": "WATERLEVEL-GATE",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "WATERLEVEL-GATE",
+        "candidates": [
+          "WATERLEVEL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "WATERLEVEL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "WATERLEVEL-GATE",
+        "objectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_4656c9d990b6443bb5b401f0",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "W07",
+      "expected": "WATERLEVEL-GATE",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "routed",
+        "tag": "WATERLEVEL-GATE",
+        "candidates": [
+          "WATERLEVEL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "WATERLEVEL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "WATERLEVEL-GATE",
+        "objectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_f154754c9204475db194aa21",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "W08",
+      "expected": "WATERLEVEL-GATE",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 5,
+      "routing": {
+        "status": "routed",
+        "tag": "WATERLEVEL-GATE",
+        "candidates": [
+          "WATERLEVEL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "WATERLEVEL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "WATERLEVEL-GATE",
+        "objectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_37dce0b8e5544569b5d42415",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "C02-R",
+      "expected": "CENSOR-GATE",
+      "baseline": "CENSOR-GATE",
+      "baseline_any_expected": true,
+      "baseline_hits": 3,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": []
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M09",
+      "expected": "ABSTAIN",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "abstain",
+        "reason": "unknown or multiple evidence gates; ask for one precise aggregate-method question",
+        "candidates": [
+          "CENSOR-GATE",
+          "OVERFLOW-GATE"
+        ]
+      },
+      "guard": "ABSTAIN",
+      "verification_failure": null,
+      "answer": null
+    },
+    {
+      "fixture": "M10",
+      "expected": "ABSTAIN",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "WATERLEVEL-GATE",
+        "candidates": [
+          "WATERLEVEL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "WATERLEVEL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "WATERLEVEL-GATE",
+        "objectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_9657e3e4af5a48ebbc116edc",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "M11",
+      "expected": "ABSTAIN",
+      "baseline": "OVERFLOW-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "CAUSAL-GATE",
+        "candidates": [
+          "CAUSAL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "CAUSAL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "CAUSAL-GATE",
+        "objectId": "sha256-3f4adbf87587fde19157f3276f3c785cee44d87b4d5d91723bf5228527f82777",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_ad429a7741ed408b91ec81c4",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/causal-claims/SKILL.md\nlocator: lines 5-9\n\n# CAUSAL-GATE\nRoutine reporting may change because of reporting completeness, population, coding, sampling or other changes. A before-after comparison alone cannot identify the cause. A plausible mechanism does not demonstrate a causal effect, individual risk or effectiveness of a program. Preserve the time window, measure and geographic unit; name plausible alternative explanations without treating them as observed.\nFictional example: visits fell by 20% after a new reporting system. Without comparable completeness and a design supporting attribution, say recorded visits fell; do not claim actual disease incidence declined due to the system.\nSource background: WHO Analysis and use of health facility data, general principles, https://www.who.int/docs/default-source/documents/ddi/facilityanalysis-generalprinciples.pdf",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    },
+    {
+      "fixture": "M12",
+      "expected": "ABSTAIN",
+      "baseline": "WATERLEVEL-GATE",
+      "baseline_any_expected": false,
+      "baseline_hits": 8,
+      "routing": {
+        "status": "routed",
+        "tag": "WATERLEVEL-GATE",
+        "candidates": [
+          "WATERLEVEL-GATE"
+        ],
+        "reason": "one explicit rule matched; retrieval must still verify"
+      },
+      "guard": "WATERLEVEL-GATE",
+      "verification_failure": null,
+      "answer": {
+        "tag": "WATERLEVEL-GATE",
+        "objectId": "sha256-7840413780b4c01c9a4833340b7587278a9c97017a0e667b201d28e65330f487",
+        "stateRoot": "sha256-e4b006e84d00c7e80a8ee8fbb33e01ea9bbf1b112434cb31adf20f3644ec434d",
+        "receiptId": "qr_2f90e5547a75457eb3e85f6c",
+        "pin": "1e0f443d69866569fe5ccc2c74372e22d55d85ef0af1fda919646ae6f655a0a0",
+        "excerpt": "source: skills/water-basic/SKILL.md\nlocator: lines 5-9\n\n# WATERLEVEL-GATE\nThe JMP at-least-basic drinking-water indicator includes households using improved source types with collection time no greater than a 30-minute round trip. Safely managed is a different, more demanding service level. Basic coverage does not establish freedom from contamination or guarantee safety for a specific household.\nFictional example: 85% at-least-basic coverage cannot be rewritten as 85% drinking uncontaminated water. Use the exact indicator label.\nSource: WHO/UNICEF JMP household methodology, https://washdata.org/data/info/household",
+        "receipt_verified": true,
+        "limitation": "Retrieval integrity does not prove the source claim, causal effect or medical accuracy."
+      }
+    }
+  ]
+}
